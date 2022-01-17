@@ -11,3 +11,5 @@ To change this do the following:
 * Select either Stable or Preview
 
 Your changes will take effect when you next launch the app.
+
+The preview build will get all new features and changes, and at times may be buggy. Once it reaches a stable version, it will be published as the 'Stable' build.
