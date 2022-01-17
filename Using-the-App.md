@@ -4,4 +4,4 @@ By signing in as your day to day account (That has Partner Network Access) you c
 
 See _https://partner.microsoft.com/en-au/_ for details
 
-**IMPORTANT: **There may be some functionality by signing in as an individual tenant's administrator, but it is currently untested.
+**IMPORTANT** - There may be some functionality by signing in as an individual tenant's administrator, but it is currently untested.
